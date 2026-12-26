@@ -1,10 +1,10 @@
 {
   "name":
-    "contracts-index",
+    "evm-contracts-source-index",
   "version":
     "0.0.0",
   "description":
-    "Ethereum Virtual Machine (EVM) Contracts source code index.",
+    "Alias for 'contracts-index'.",
   "funding": {
     "type":
       "patreon",
