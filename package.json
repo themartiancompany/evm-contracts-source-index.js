@@ -1,10 +1,10 @@
 {
   "name":
-    "local-user-repository",
+    "evm-openpgp-keyserver",
   "version":
-    "0.0.2",
+    "0.0.0",
   "description":
-    "Local User Repository (lur).",
+    "Ethereum Virtual Machine (EVM) OpenPGP key server.",
   "funding": {
     "type":
       "patreon",
