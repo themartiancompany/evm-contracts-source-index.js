@@ -1,10 +1,10 @@
 {
   "name":
-    "evm-openpgp-keyserver",
+    "contracts-index",
   "version":
     "0.0.0",
   "description":
-    "Ethereum Virtual Machine (EVM) OpenPGP key server.",
+    "Ethereum Virtual Machine (EVM) Contracts source code index.",
   "funding": {
     "type":
       "patreon",
