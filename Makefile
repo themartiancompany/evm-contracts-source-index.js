@@ -27,9 +27,9 @@
 _NPM ?= false
 SHELL ?= bash
 PREFIX ?= /usr/local
-_PROGRAM=evm-openpgp-keyserver
-_PROJECT_NPM=evm-openpgp-keyserver
-_PROJECT=evm-openpgp-keyserver.js
+_PROGRAM=evm-contracts-source-index
+_PROJECT_NPM=contracts-index
+_PROJECT=evm-contracts-source-index.js
 _NAMESPACE=themartiancompany
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 USR_DIR=$(DESTDIR)$(PREFIX)
